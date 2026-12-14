@@ -1,0 +1,13 @@
+{
+  "name": "forge-dashboards-background-script-entry-poc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node validate.js",
+    "validate:workaround": "cd workaround && node ../validate.js"
+  },
+  "devDependencies": {
+    "@forge/manifest": "13.9.1",
+    "tslib": "^2.9.1"
+  }
+}
