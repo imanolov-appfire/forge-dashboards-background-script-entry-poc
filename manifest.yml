@@ -11,9 +11,25 @@ modules:
       description: Widget served from the shared multi-entry resource
       thumbnail: resource:app;icon.svg
 
-  # Fails validation: the background script cannot reference an entry of the shared resource.
+  # Fails validation: the only background script that cannot reference an entry of the shared resource.
   dashboards:backgroundScript:
     - key: poc-hub
+      resource: app/hub
+
+  # Same reference passes for every other background script module.
+  jira:dashboardBackgroundScript:
+    - key: poc-jira-dashboard-hub
+      resource: app/hub
+  jira:issueViewBackgroundScript:
+    - key: poc-issue-view-hub
+      resource: app/hub
+  jira:globalBackgroundScript:
+    - key: poc-global-hub
+      resource: app/hub
+      experience:
+        - all
+  confluence:backgroundScript:
+    - key: poc-confluence-hub
       resource: app/hub
 
 resources:
